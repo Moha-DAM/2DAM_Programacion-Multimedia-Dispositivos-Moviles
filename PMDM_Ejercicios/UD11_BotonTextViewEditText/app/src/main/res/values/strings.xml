@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">UD1-1_Boton-TextView-EditText</string>
+    <string name="bottonOK">OK</string>
+    <string name="textPulsarBotton">Pulsar el Botton</string>
+    <string name="textHolaMondo">Hola Mondo!!</string>
+
+</resources>

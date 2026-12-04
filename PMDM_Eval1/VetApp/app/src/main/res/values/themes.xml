@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base de la App (plantilla de Android Studio) -->
+    <style name="Base.Theme.VetApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.VetApp" parent="Base.Theme.VetApp" />
+</resources>

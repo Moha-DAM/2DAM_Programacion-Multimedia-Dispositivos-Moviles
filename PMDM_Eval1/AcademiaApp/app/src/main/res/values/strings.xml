@@ -1,0 +1,41 @@
+<resources>
+    <!-- Textos en CASTELLANO (idioma por defecto). Ningún texto visible se escribe a mano (UD2.3) -->
+    <string name="app_name">AcademiaApp</string>
+    <string name="desc_logo">Logo de la academia</string>
+    <string name="desc_video">Ver el vídeo del curso</string>
+
+    <!-- Login -->
+    <string name="hint_login">Login</string>
+    <string name="hint_pass">Contraseña</string>
+    <string name="recordarme">Recordarme</string>
+    <string name="entrar">Entrar</string>
+    <string name="error_campos_vacios">Escribe el login y la contraseña</string>
+    <string name="error_login">Login o contraseña incorrectos</string>
+    <string name="error_bd">Error al acceder a la base de datos</string>
+
+    <!-- Cabecera: %1$s = nombre del alumno, %2$d = nivel -->
+    <string name="cabecera_alumno">%1$s · Nivel %2$d</string>
+
+    <!-- Cursos -->
+    <string name="titulo_cursos">Cursos</string>
+    <string name="filtrar_categoria">Categoría:</string>
+    <string name="todas">Todas</string>
+    <string name="sin_cursos">No hay cursos</string>
+    <string name="info_curso">%1$s · Nivel %2$d</string>
+    <!-- %% = el símbolo % (en un texto con formato hay que escribirlo dos veces) -->
+    <string name="progreso_curso">%1$d %% completado</string>
+    <string name="curso_completado">Completado</string>
+    <string name="abrir_video_con">Abrir el vídeo con…</string>
+    <string name="salir">Salir</string>
+
+    <!-- Lecciones -->
+    <string name="titulo_lecciones">Lecciones: %1$s</string>
+    <string name="instrucciones_lecciones">Pulsa una lección para marcarla o desmarcarla</string>
+    <string name="sin_lecciones">Este curso no tiene lecciones</string>
+    <string name="titulo_leccion">%1$d. %2$s</string>
+    <string name="duracion_leccion">%1$d min</string>
+    <string name="leccion_completada">Completada</string>
+    <string name="leccion_pendiente">Pendiente</string>
+    <string name="error_curso">No se ha encontrado el curso</string>
+    <string name="volver">Volver</string>
+</resources>

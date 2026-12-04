@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla 2 - Cursos -->
+<!-- android:id="@+id/main": la plantilla de la Activity le pone el espacio de las barras del sistema
+     (setPadding). Por eso el margen de la pantalla va en layout_margin y no en padding -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="16dp"
+    tools:context=".CursosActivity">
+
+    <!-- Cabecera común -->
+    <include
+        android:id="@+id/cabecera"
+        layout="@layout/layout_cabecera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Filtro por categoría -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/filtrar_categoria" />
+
+        <Spinner
+            android:id="@+id/spinnerCategorias"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- Mensaje de error: solo se ve si la lista está vacía -->
+    <TextView
+        android:id="@+id/txtSinCursos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="@string/sin_cursos"
+        android:textSize="18sp"
+        android:visibility="gone" />
+
+    <!-- Lista de cursos: ocupa todo el espacio libre (weight = 1) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerCursos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/btnSalir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/salir" />
+
+</LinearLayout>

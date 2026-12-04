@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla 3 - Lecciones -->
+<!-- android:id="@+id/main": la plantilla de la Activity le pone el espacio de las barras del sistema
+     (setPadding). Por eso el margen de la pantalla va en layout_margin y no en padding -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="16dp"
+    tools:context=".LeccionesActivity">
+
+    <!-- Cabecera común -->
+    <include
+        android:id="@+id/cabecera"
+        layout="@layout/layout_cabecera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/instrucciones_lecciones" />
+
+    <!-- Mensaje de error: solo se ve si el curso no tiene lecciones -->
+    <TextView
+        android:id="@+id/txtSinLecciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="@string/sin_lecciones"
+        android:textSize="18sp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerLecciones"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/volver" />
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Ejercio1_NumeroPrimo</string>
+
+    <string name="text_PedirNumero">Introduce un número</string>
+    <string name="text_NumeroPrimo">Es un número primo</string>
+    <string name="text_NumeroNoPrimo">NO Es un número primo</string>
+    <string name="btn_Comprobar">Comprobar</string>
+    <string name="btn_Reiniciar">Reiniciar</string>
+    <string name="hint_TuNumero">Tu número</string>
+
+</resources>

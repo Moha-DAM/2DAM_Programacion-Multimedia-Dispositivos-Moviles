@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla 4 - Ajustes: tema e idioma -->
+<!-- android:id="@+id/main": la plantilla de la Activity le pone el espacio de las barras del sistema
+     (setPadding). Por eso el margen de la pantalla va en layout_margin y no en padding -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="16dp"
+    tools:context=".AjustesActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="@string/titulo_ajustes"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Tema -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tema"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgTema"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbClaro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/claro" />
+
+        <RadioButton
+            android:id="@+id/rbOscuro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/oscuro" />
+    </RadioGroup>
+
+    <!-- Idioma -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/idioma"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgIdioma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbCastellano"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/castellano" />
+
+        <RadioButton
+            android:id="@+id/rbIngles"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ingles" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/volver" />
+
+</LinearLayout>

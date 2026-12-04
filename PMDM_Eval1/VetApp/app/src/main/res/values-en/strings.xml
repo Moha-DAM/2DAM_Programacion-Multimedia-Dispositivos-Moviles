@@ -1,0 +1,67 @@
+<resources>
+    <!-- Textos en INGLÉS: mismas claves (name) que values/strings.xml -->
+    <string name="app_name">VetApp</string>
+    <string name="eslogan">Veterinary clinic</string>
+    <string name="desc_logo">Clinic logo</string>
+    <string name="desc_foto">Pet photo</string>
+
+    <!-- Login -->
+    <string name="hint_login">User</string>
+    <string name="hint_pass">Password</string>
+    <string name="recordarme">Remember me</string>
+    <string name="entrar">Sign in</string>
+    <string name="error_campos_vacios">Enter your user and password</string>
+    <string name="error_login">Wrong user or password</string>
+    <string name="bienvenida">Hello, %1$s</string>
+
+    <!-- Pets -->
+    <string name="titulo_mascotas">Pets</string>
+    <string name="ajustes">Settings</string>
+    <string name="filtrar_especie">Species:</string>
+    <string name="todas">All</string>
+    <string name="sin_mascotas">There are no pets</string>
+    <string name="anadir_mascota">Add pet</string>
+    <string name="ayuda_mascotas">Tap a pet to edit or delete it</string>
+    <string name="datos_mascota">%1$s · Age: %2$d</string>
+    <string name="dueno_mascota">Owner: %1$s</string>
+
+    <!-- Pet card -->
+    <string name="titulo_nueva_mascota">New pet</string>
+    <string name="titulo_editar_mascota">Pet card</string>
+    <string name="hacer_foto">Take photo</string>
+    <string name="hint_nombre">Name *</string>
+    <string name="hint_especie">Species (Dog, Cat…) *</string>
+    <string name="hint_edad">Age in years *</string>
+    <string name="hint_dueno">Owner\'s name *</string>
+    <string name="hint_telefono">Owner\'s phone (optional)</string>
+    <string name="hint_observaciones">Notes (optional)</string>
+    <string name="guardar">Save</string>
+    <string name="eliminar">Delete</string>
+    <string name="llamar_dueno">Call the owner</string>
+    <string name="volver">Back</string>
+
+    <!-- Messages -->
+    <string name="error_campos">Fill in name, species, age and owner</string>
+    <string name="error_edad">Age must be a number from 0 to 30</string>
+    <string name="error_bd">Database access error</string>
+    <string name="error_mascota">Pet not found</string>
+    <string name="mascota_guardada">Pet saved</string>
+    <string name="mascota_eliminada">Pet deleted</string>
+    <string name="eliminar_titulo">Delete pet</string>
+    <string name="eliminar_mensaje">Are you sure you want to delete?</string>
+    <string name="si">Yes</string>
+    <string name="cancelar">Cancel</string>
+    <string name="permiso_denegado">Without camera permission the photo cannot be taken</string>
+    <string name="error_camara">The camera could not be opened</string>
+    <string name="error_foto">No photo was received</string>
+    <string name="error_llamar">There is no app to make calls</string>
+
+    <!-- Settings -->
+    <string name="titulo_ajustes">Settings</string>
+    <string name="tema">Theme</string>
+    <string name="claro">Light</string>
+    <string name="oscuro">Dark</string>
+    <string name="idioma">Language</string>
+    <string name="castellano">Spanish</string>
+    <string name="ingles">English</string>
+</resources>

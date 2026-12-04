@@ -1,0 +1,69 @@
+<resources>
+    <!-- Textos en CASTELLANO (idioma por defecto). Ningún texto visible se escribe a mano (UD2.3) -->
+    <string name="app_name">VetApp</string>
+    <string name="eslogan">Clínica veterinaria</string>
+    <string name="desc_logo">Logo de la clínica</string>
+    <string name="desc_foto">Foto de la mascota</string>
+
+    <!-- Login -->
+    <string name="hint_login">Usuario</string>
+    <string name="hint_pass">Contraseña</string>
+    <string name="recordarme">Recordarme</string>
+    <string name="entrar">Entrar</string>
+    <string name="error_campos_vacios">Escribe el usuario y la contraseña</string>
+    <string name="error_login">Usuario o contraseña incorrectos</string>
+    <!-- %1$s = nombre del veterinario -->
+    <string name="bienvenida">Hola, %1$s</string>
+
+    <!-- Mascotas -->
+    <string name="titulo_mascotas">Mascotas</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="filtrar_especie">Especie:</string>
+    <string name="todas">Todas</string>
+    <string name="sin_mascotas">No hay mascotas</string>
+    <string name="anadir_mascota">Añadir mascota</string>
+    <string name="ayuda_mascotas">Pulsa una mascota para editarla o eliminarla</string>
+    <!-- %1$s = especie, %2$d = edad -->
+    <string name="datos_mascota">%1$s · Edad: %2$d</string>
+    <string name="dueno_mascota">Dueño: %1$s</string>
+
+    <!-- Ficha -->
+    <string name="titulo_nueva_mascota">Nueva mascota</string>
+    <string name="titulo_editar_mascota">Ficha de la mascota</string>
+    <string name="hacer_foto">Hacer foto</string>
+    <string name="hint_nombre">Nombre *</string>
+    <string name="hint_especie">Especie (Perro, Gato…) *</string>
+    <string name="hint_edad">Edad en años *</string>
+    <string name="hint_dueno">Nombre del dueño *</string>
+    <string name="hint_telefono">Teléfono del dueño (opcional)</string>
+    <string name="hint_observaciones">Observaciones (opcional)</string>
+    <string name="guardar">Guardar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="llamar_dueno">Llamar al dueño</string>
+    <string name="volver">Volver</string>
+
+    <!-- Mensajes -->
+    <string name="error_campos">Rellena nombre, especie, edad y dueño</string>
+    <string name="error_edad">La edad debe ser un número de 0 a 30</string>
+    <string name="error_bd">Error al acceder a la base de datos</string>
+    <string name="error_mascota">No se ha encontrado la mascota</string>
+    <string name="mascota_guardada">Mascota guardada</string>
+    <string name="mascota_eliminada">Mascota eliminada</string>
+    <string name="eliminar_titulo">Eliminar mascota</string>
+    <string name="eliminar_mensaje">¿Está seguro de que desea borrar?</string>
+    <string name="si">Sí</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="permiso_denegado">Sin permiso de cámara no se puede hacer la foto</string>
+    <string name="error_camara">No se ha podido abrir la cámara</string>
+    <string name="error_foto">No se ha recibido la foto</string>
+    <string name="error_llamar">No hay ninguna App para llamar</string>
+
+    <!-- Ajustes -->
+    <string name="titulo_ajustes">Ajustes</string>
+    <string name="tema">Tema</string>
+    <string name="claro">Claro</string>
+    <string name="oscuro">Oscuro</string>
+    <string name="idioma">Idioma</string>
+    <string name="castellano">Castellano</string>
+    <string name="ingles">Inglés</string>
+</resources>

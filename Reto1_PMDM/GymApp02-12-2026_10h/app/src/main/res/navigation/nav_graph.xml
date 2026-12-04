@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/logoFragment">
+
+    <!-- Pantalla Logo -->
+
+    <fragment
+        android:id="@+id/logoFragment"
+        android:name="es.elorrieta.gymapp.fragments.LogoFragment"
+        android:label="LogoFragment"
+        tools:layout="@layout/fragment_logo">
+
+        <action
+            android:id="@+id/action_logoFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/logoFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- Pantalla Login -->
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="es.elorrieta.gymapp.fragments.LoginFragment"
+        android:label="LoginFragment"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_loginFragment_to_workoutsFragment"
+            app:destination="@id/workoutsFragment" />
+
+        <action
+            android:id="@+id/action_loginFragment_to_registroFragment"
+            app:destination="@id/registroFragment" />
+
+    </fragment>
+
+    <!-- Pantalla Workouts -->
+
+    <fragment
+        android:id="@+id/workoutsFragment"
+        android:name="es.elorrieta.gymapp.fragments.WorkoutsFragment"
+        android:label="WorkoutsFragment"
+        tools:layout="@layout/fragment_workouts">
+
+        <action
+            android:id="@+id/action_workoutsFragment_to_perfilFragment"
+            app:destination="@id/PerfilFragment" />
+
+        <action
+            android:id="@+id/action_workoutsFragment_to_entrenadorFragment"
+            app:destination="@id/entrenadorFragment" />
+
+        <action
+            android:id="@+id/action_workoutsFragment_to_ejerciciosFragment"
+            app:destination="@id/ejerciciosFragment" />
+
+    </fragment>
+
+    <!-- Pantalla Entrenador -->
+
+    <fragment
+        android:id="@+id/entrenadorFragment"
+        android:name="es.elorrieta.gymapp.fragments.EntrenadorFragment"
+        android:label="Entrenador"
+        tools:layout="@layout/fragment_entrenador">
+
+        <!-- Boton "Gestionar Workouts" -->
+        <action
+            android:id="@+id/action_entrenadorFragment_to_gestionWorkoutsFragment"
+            app:destination="@id/gestionWorkoutsFragment" />
+
+        <!-- Boton "Gestionar Ejercicios" -->
+        <action
+            android:id="@+id/action_entrenadorFragment_to_gestionEjerciciosFragment"
+            app:destination="@id/gestionEjerciciosFragment" />
+
+        <!-- Boton Perfil de la cabecera -->
+        <action
+            android:id="@+id/action_entrenadorFragment_to_perfilFragment"
+            app:destination="@id/PerfilFragment" />
+
+    </fragment>
+
+    <!-- Pantalla Gestión Workouts -->
+
+    <fragment
+        android:id="@+id/gestionWorkoutsFragment"
+        android:name="es.elorrieta.gymapp.fragments.GestionWorkoutsFragment"
+        android:label="Gestionar Workouts"
+        tools:layout="@layout/fragment_gestion_workouts" />
+
+    <!-- Pantalla Gestion Ejercicios (CRUD de ejercicios del entrenador) -->
+
+    <fragment
+        android:id="@+id/gestionEjerciciosFragment"
+        android:name="es.elorrieta.gymapp.fragments.GestionEjerciciosFragment"
+        android:label="Gestionar Ejercicios"
+        tools:layout="@layout/fragment_gestion_ejercicios">
+
+        <!-- Boton Perfil de la cabecera -->
+        <action
+            android:id="@+id/action_gestionEjerciciosFragment_to_perfilFragment"
+            app:destination="@id/PerfilFragment" />
+
+        <!-- Abrir el formulario (nuevo o editar ejercicio) -->
+        <action
+            android:id="@+id/action_gestionEjerciciosFragment_to_ejercicioFormFragment"
+            app:destination="@id/ejercicioFormFragment" />
+
+    </fragment>
+
+    <!-- Pantalla Registro -->
+
+    <fragment
+        android:id="@+id/registroFragment"
+        android:name="es.elorrieta.gymapp.fragments.RegistroFragment"
+        android:label="RegistroFragment"
+        tools:layout="@layout/fragment_registro" />
+
+    <!-- Pantalla Perfil -->
+
+    <fragment
+        android:id="@+id/PerfilFragment"
+        android:name="es.elorrieta.gymapp.fragments.PerfilFragment"
+        android:label="Mi perfil"
+        tools:layout="@layout/fragment_perfil" />
+
+
+    <fragment
+        android:id="@+id/ejerciciosFragment"
+        android:name="es.elorrieta.gymapp.fragments.EjerciciosFragment"
+        android:label="EjerciciosFragment"
+        tools:layout="@layout/fragment_ejercicios">
+
+        <argument
+            android:name="workoutId"
+            app:argType="long" />
+
+        <action
+            android:id="@+id/action_ejerciciosFragment_to_perfilFragment"
+            app:destination="@id/PerfilFragment" />
+        <action
+            android:id="@+id/action_ejerciciosFragment_to_detalleEjercicioFragment"
+            app:destination="@id/detalleEjercicioFragment"/>
+
+    </fragment>
+    <fragment
+        android:id="@+id/detalleEjercicioFragment"
+        android:name="es.elorrieta.gymapp.fragments.DetalleEjercicioFragment"
+        android:label="DetalleEjercicioFragment"
+        tools:layout="@layout/fragment_detalle_ejercicio">
+
+
+        <action
+            android:id="@+id/action_ejercicio_detalle_fragment_to_perfil_fragment"
+            app:destination="@id/PerfilFragment" />
+
+        <argument
+            android:name="ejercicioId"
+            app:argType="long" />
+
+    </fragment>
+
+    <!-- Pantalla Formulario de ejercicio (crear y editar) -->
+    <fragment
+        android:id="@+id/ejercicioFormFragment"
+        android:name="es.elorrieta.gymapp.fragments.EjercicioFormFragment"
+        android:label="EjercicioFormFragment"
+        tools:layout="@layout/fragment_ejercicio_form">
+
+        <!-- 0 = ejercicio nuevo; otro numero = id del ejercicio que se edita -->
+        <argument
+            android:name="ejercicioId"
+            app:argType="long" />
+
+        <!-- Workout al que pertenece el ejercicio -->
+        <argument
+            android:name="workoutId"
+            app:argType="long" />
+
+        <!-- Boton Perfil de la cabecera -->
+        <action
+            android:id="@+id/action_ejercicioFormFragment_to_perfilFragment"
+            app:destination="@id/PerfilFragment" />
+
+    </fragment>
+</navigation>

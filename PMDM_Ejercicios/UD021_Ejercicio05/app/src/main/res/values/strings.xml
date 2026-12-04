@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">UD02-1_Ejercicio05</string>
+
+    <string name="txt_titleQuestion">Cual es el mas mejor video juego ?</string>
+    <string name="txt_typeVideoJ">A ver cuál escoges...</string>
+    <string name="rbtn_fallout4">Fallout 4</string>
+    <string name="rbtnLeageOfLegends">Leage Of Legends</string>
+    <string name="rbtn_fortnite">Fortnite</string>
+    <string name="rbtn_teamFortress2">team Fortress 2</string>
+    <string name="cbx_questionGusta">Te gusta la encuesta ?</string>
+    <string name="txt_answerTypeVideoJ">Veo que te gusta el </string>
+    
+    <string name="txt_msjMolan">¡Sí que te mola!</string>
+    <string name="txt_msjNoMolan">¡¿No te molan!?</string>
+
+
+</resources>

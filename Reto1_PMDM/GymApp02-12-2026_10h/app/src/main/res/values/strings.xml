@@ -1,0 +1,386 @@
+<resources>
+
+    <!-- ================= LOGO ================= -->
+
+    <string name="app_name">GymApp</string>
+    <string name="logo_gymapp">Logo GymApp</string>
+    <string name="gymapp">GymApp</string>
+    <string name="tu_mejor_versi_n_empieza_hoy">TU MEJOR VERSIÓN EMPIEZA HOY</string>
+
+    <!-- ================= COMUNES ================= -->
+
+    <string name="desc_logo">Logo del gimnasio</string>
+    <string name="tipo_cliente">Cliente</string>
+    <string name="tipo_entrenador">Entrenador</string>
+    <string name="volver">Volver</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+
+    <!-- ================= LOGIN ================= -->
+
+    <string name="login_subtitulo">Inicia sesión</string>
+    <string name="login_hint_login">Login</string>
+    <string name="login_hint_pass">Contraseña</string>
+    <string name="login_tipo">Tipo de usuario</string>
+    <string name="login_recordar">Recordarme</string>
+    <string name="login_entrar">Iniciar sesión</string>
+    <string name="login_ir_registro">¿No tienes cuenta? Regístrate</string>
+    <string name="login_error_vacio">Rellena el login y la contraseña</string>
+    <string name="login_error_credenciales">Login, contraseña o tipo de usuario incorrectos</string>
+    <string name="login_error_bd">Error al acceder a la base de datos</string>
+
+    <!-- ============================ REGISTRO ================================ -->
+    <string name="registro_titulo">Crear cuenta</string>
+    <string name="registro_hint_login">Nombre de usuario</string>
+    <string name="registro_hint_password">Contraseña</string>
+    <string name="registro_hint_nombre">Nombre</string>
+    <string name="registro_hint_apellidos">Apellidos</string>
+    <string name="registro_hint_email">Correo electrónico</string>
+    <string name="registro_boton_registrar">Registrarse</string>
+
+    <string name="registro_hint_fecha">Fecha de nacimiento</string>
+    <string name="registro_desc_foto">Foto de perfil del usuario</string>
+
+    <string name="confirmar_contraseña">Confirmar contraseña</string>
+
+    <!-- ================= PERFIL ================= -->
+
+    <string name="mi_perfil">Mi perfil</string>
+    <string name="foto_de_perfil">Foto de perfil</string>
+    <string name="nivel_usuario">Nivel %1$d</string>
+
+    <!-- ================= FOTO ================= -->
+
+    <string name="hacer_cambiar_foto">Hacer / cambiar foto</string>
+    <string name="borrar_foto">Borrar foto</string>
+
+    <!-- ================= DATOS DEL USUARIO ================= -->
+
+    <string name="login_no_editable">Login (no editable)</string>
+    <string name="nivel_no_editable">Nivel (no editable)</string>
+    <string name="login">Login</string>
+    <string name="nivel">Nivel</string>
+    <string name="nombre">Nombre</string>
+    <string name="apellidos">Apellidos</string>
+    <string name="email">Email</string>
+    <string name="fecha_de_nacimiento">Fecha de nacimiento</string>
+    <string name="fecha_de_nacimiento_dd_mm_yyyy">Fecha de nacimiento (dd/MM/yyyy)</string>
+
+    <!-- ================= CONTRASEÑA ================= -->
+
+    <string name="nueva_contrase_a">Nueva contraseña</string>
+    <string name="repetir_contrasena">Repetir contraseña</string>
+
+    <!-- ================= TEMA ================= -->
+
+    <string name="tema">Tema</string>
+    <string name="claro">Claro</string>
+    <string name="oscuro">Oscuro</string>
+
+    <!-- ================= IDIOMA ================= -->
+
+    <string name="idioma">Idioma</string>
+    <string name="castellano">Castellano</string>
+    <string name="english">English</string>
+    <string name="arabe">العربية</string>
+    <!-- ================= MENSAJES PERFIL ================= -->
+
+    <string name="completa_campos">Completa los campos obligatorios</string>
+    <string name="email_incorrecto">Email incorrecto</string>
+    <string name="contrasenas_no_coinciden">Las contraseñas no coinciden</string>
+    <string name="cambios_guardados">Cambios guardados correctamente</string>
+    <string name="error_guardar">Error al guardar los cambios</string>
+    <string name="no_hay_usuarios">No se ha encontrado el usuario</string>
+
+    <!-- ================= MENSAJES CÁMARA ================= -->
+
+    <string name="foto_guardada">Foto guardada correctamente</string>
+    <string name="foto_borrada">Foto eliminada correctamente</string>
+    <string name="permiso_denegado">Permiso de cámara denegado</string>
+    <string name="error_camara">No se pudo abrir la cámara</string>
+    <string name="error_foto">Error al guardar la foto</string>
+
+    <!-- WORKOUTS STRINGS  -->
+    <string name="msg_xml_workouts_nivel">Nivel</string>
+    <string name="xml_titulo_workouts"><b>Workouts</b></string>
+    <string name="msg_workouts_ejercicios_completados">%d%% de ejercicios completados</string>
+    <string name="msg_workouts_nivel_workout">Nivel %d</string>
+    <string name="todos_los_niveles">Todos los niveles</string>
+    <string name="workouts_sin_resultados">No hay workouts disponibles</string>
+
+    <!-- PANTALLA EJERCICIOS -->
+
+    <string name="ejercicios_titulo">Ejercicios</string>
+
+    <string name="ejercicios_filtrar">Filtrar por tipo</string>
+
+    <string name="ejercicios_todos">Todos los tipos</string>
+
+    <string name="ejercicios_completar_workout">Completar Workout</string>
+
+    <string name="ejercicios_desmarcar_workout">Desmarcar Workout</string>
+
+    <string name="ejercicios_volver">Volver</string>
+
+    <string name="ejercicios_sin_resultados">No hay ejercicios disponibles</string>
+
+    <string name="ejercicios_completado">✓ Completado</string>
+
+    <string name="ejercicios_pendiente">Pendiente</string>
+
+    <string name="ejercicios_tiempo">Tiempo estimado: %1$d min</string>
+
+    <string name="ejercicios_nombre_orden">%1$d. %2$s</string>
+
+    <string name="ejercicios_workout_completado">Workout completado correctamente</string>
+
+    <string name="ejercicios_workout_desmarcado">Workout desmarcado correctamente</string>
+
+    <string name="ejercicios_error_datos">No se ha encontrado el usuario o el workout</string>
+
+    <!-- EJERCICIO DETALLE STRINGS -->
+    <string name="frg_ejercicio_titulo">DETALLE DEL EJERCICIO</string>
+    <string name="label_frg_ejer_nombre_ejercicio">Nombre ejercicio:</string>
+    <string name="msg_frg_ejercicio_nivel_usuario">Nivel %d</string>
+    <string name="label_frg_ejer_descripcion">Descripcion ejercicio:</string>
+    <string name="label_frg_ejer_tipo">Tipo ejercicio:</string>
+    <string name="label_frg_ejer_tiempo_esti">Tiempo estimado:</string>
+    <string name="val_frg_ejercicio_btn_volver">VOLVER</string>
+    <string name="label_frg_ejer_perfil">perfil</string>
+    <string name="label_frg_ejer_estado">estado:</string>
+    <string name="val_frg_ejercicio_btn_estado">pendiente</string>
+    <string name="val_frg_ejercicio_tiempo_estimado">%d minuto(s)</string>
+    <string name="val_frg_ejercicio_tipo">tipo_ejer</string>
+    <string name="val_frg_ejercicio_descripcion">descripcion del ejer</string>
+    <string name="val_frg_ejercicio_nombre_ejercicio">el nombre del ejer</string>
+    <string name="label_frg_ejer_checkbox_completado">COMPLETADO?</string>
+    <string name="ejercicio_detalles_error">Error: usuario no encontrado</string>
+
+    <!-- ================= GESTIONAR EJERCICIOS (Entrenador) ================= -->
+    <string name="gestej_workout">Workout</string>
+    <string name="gestej_hint_descripcion">Descripción (opcional)</string>
+    <string name="gestej_error_campos">Rellena nombre, tipo, tiempo y orden (números mayores que 0)</string>
+    <string name="gestej_sin_workouts">No hay workouts. Crea primero un workout</string>
+    <string name="gestej_sin_ejercicios">Este workout todavía no tiene ejercicios</string>
+    <string name="gestej_anadido">Ejercicio añadido</string>
+    <string name="gestej_modificado">Ejercicio modificado</string>
+    <string name="gestej_eliminado">Ejercicio eliminado</string>
+    <string name="gestej_borrar_titulo">Eliminar ejercicio</string>
+    <string name="gestej_borrar_mensaje">¿Está seguro de que desea borrar?</string>
+    <string name="gestej_si">Sí</string>
+    <string name="gestej_cancelar">Cancelar</string>
+    <string name="gestej_error_bd">Error al acceder a la base de datos</string>
+
+    <string name="logo_gimnasio">Logo del gimnasio</string>
+
+    <string name="ej_sentadillas">Sentadillas</string>
+    <string name="desc_sentadillas">Baja la cadera como si te sentaras y sube despacio.</string>
+    <!-- ================= WORKOUTS ================= -->
+
+    <string name="workout_1">Iniciación cuerpo completo</string>
+    <string name="workout_2">Cardio suave</string>
+    <string name="workout_3">Movilidad y estiramientos</string>
+    <string name="workout_4">Fuerza tren superior</string>
+    <string name="workout_5">Core y abdominales</string>
+    <string name="workout_6">HIIT quemagrasa</string>
+    <string name="workout_7">Piernas y glúteos</string>
+    <string name="workout_8">Fuerza total avanzada</string>
+    <string name="workout_9">Resistencia y cardio intenso</string>
+
+    <!-- ================= TIPOS ================= -->
+
+    <string name="tipo_piernas">Piernas</string>
+    <string name="tipo_pecho">Pecho</string>
+    <string name="tipo_core">Core</string>
+    <string name="tipo_cardio">Cardio</string>
+    <string name="tipo_movilidad">Movilidad</string>
+    <string name="tipo_espalda">Espalda</string>
+    <string name="tipo_hombro">Hombro</string>
+    <string name="tipo_triceps">Tríceps</string>
+    <string name="tipo_abdomen">Abdomen</string>
+    <string name="tipo_gluteos">Glúteos</string>
+    <string name="tipo_pliometria">Pliometría</string>
+
+    <!-- ================= EJERCICIOS ================= -->
+
+    <string name="ej_flexiones_rodillas">Flexiones en rodillas</string>
+    <string name="desc_flexiones_rodillas">Apoya las rodillas y baja el pecho hasta casi tocar el suelo.</string>
+
+    <string name="ej_plancha">Plancha</string>
+    <string name="desc_plancha">Mantén el cuerpo recto sobre antebrazos y puntas de los pies.</string>
+
+    <string name="ej_marcha">Marcha en el sitio</string>
+    <string name="desc_marcha">Camina sin moverte levantando las rodillas.</string>
+
+    <string name="ej_jumping_jacks">Jumping jacks</string>
+    <string name="desc_jumping_jacks">Salta abriendo piernas y brazos a la vez.</string>
+
+    <string name="ej_estiramientos">Estiramientos</string>
+    <string name="desc_estiramientos">Estira piernas, espalda y brazos sin rebotes.</string>
+
+    <string name="ej_rotacion_hombros">Rotación de hombros</string>
+    <string name="desc_rotacion_hombros">Haz círculos amplios con los hombros hacia delante y hacia atrás.</string>
+
+    <string name="ej_gato_camello">Gato-camello</string>
+    <string name="desc_gato_camello">A cuatro patas, arquea y redondea la espalda despacio.</string>
+
+    <string name="ej_isquiotibiales">Estiramiento de isquiotibiales</string>
+    <string name="desc_isquiotibiales">Sentado con las piernas estiradas, lleva las manos hacia los pies.</string>
+
+    <string name="ej_cuadriceps">Estiramiento de cuádriceps</string>
+    <string name="desc_cuadriceps">De pie, sujeta el empeine y lleva el talón hacia el glúteo.</string>
+
+    <string name="ej_flexiones">Flexiones</string>
+    <string name="desc_flexiones">Cuerpo recto, baja el pecho y empuja hacia arriba.</string>
+
+    <string name="ej_remo">Remo con mancuerna</string>
+    <string name="desc_remo">Apoyado en un banco, sube la mancuerna hacia la cadera.</string>
+
+    <string name="ej_press_hombros">Press de hombros</string>
+    <string name="desc_press_hombros">Sentado, sube las mancuernas hasta estirar los brazos.</string>
+
+    <string name="ej_fondos">Fondos en banco</string>
+    <string name="desc_fondos">Con las manos en un banco, baja y sube doblando los codos.</string>
+
+    <string name="ej_crunch">Crunch</string>
+    <string name="desc_crunch">Tumbado, eleva los hombros sin tirar del cuello.</string>
+
+    <string name="ej_plancha_lateral">Plancha lateral</string>
+    <string name="desc_plancha_lateral">De lado, sobre un antebrazo, con la cadera alta.</string>
+
+    <string name="ej_elevacion_piernas">Elevación de piernas</string>
+    <string name="desc_elevacion_piernas">Tumbado, sube las piernas rectas y bájalas despacio.</string>
+
+    <string name="ej_bicicleta">Bicicleta abdominal</string>
+    <string name="desc_bicicleta">Tumbado, lleva el codo hacia la rodilla contraria alternando.</string>
+
+    <string name="ej_burpees">Burpees</string>
+    <string name="desc_burpees">Agáchate, lleva los pies atrás, vuelve y salta con los brazos arriba.</string>
+
+    <string name="ej_mountain_climbers">Mountain climbers</string>
+    <string name="desc_mountain_climbers">En posición de plancha, lleva las rodillas al pecho alternando rápido.</string>
+
+    <string name="ej_sentadilla_salto">Sentadilla con salto</string>
+    <string name="desc_sentadilla_salto">Haz una sentadilla y salta hacia arriba al subir.</string>
+
+    <string name="ej_skipping">Skipping</string>
+    <string name="desc_skipping">Corre en el sitio subiendo las rodillas a la altura de la cadera.</string>
+
+    <string name="ej_plancha_toque">Plancha con toque de hombro</string>
+    <string name="desc_plancha_toque">En plancha alta, toca el hombro contrario con cada mano sin mover la cadera.</string>
+
+    <string name="ej_zancadas">Zancadas</string>
+    <string name="desc_zancadas">Da un paso largo y baja hasta que la rodilla casi toque el suelo.</string>
+
+    <string name="ej_sentadilla_bulgara">Sentadilla búlgara</string>
+    <string name="desc_sentadilla_bulgara">Con un pie apoyado detrás en un banco, baja y sube.</string>
+
+    <string name="ej_puente_gluteos">Puente de glúteos</string>
+    <string name="desc_puente_gluteos">Tumbado boca arriba, eleva la cadera apretando los glúteos.</string>
+
+    <string name="ej_saltos_cajon">Saltos al cajón</string>
+    <string name="desc_saltos_cajon">Salta encima de un cajón estable y baja con cuidado.</string>
+
+    <string name="ej_peso_muerto">Peso muerto con mancuernas</string>
+    <string name="desc_peso_muerto">Con la espalda recta, baja las mancuernas pegadas a las piernas y sube.</string>
+
+    <string name="ej_press_banca">Press de banca con mancuernas</string>
+    <string name="desc_press_banca">Tumbado en un banco, empuja las mancuernas hacia arriba.</string>
+
+    <string name="ej_dominadas">Dominadas</string>
+    <string name="desc_dominadas">Colgado de una barra, sube hasta que la barbilla pase la barra.</string>
+
+    <string name="ej_sentadilla_goblet">Sentadilla goblet</string>
+    <string name="desc_sentadilla_goblet">Sujeta una mancuerna delante del pecho y haz la sentadilla.</string>
+
+    <string name="ej_plancha_peso">Plancha con peso</string>
+    <string name="desc_plancha_peso">Plancha sobre antebrazos con un disco sobre la espalda.</string>
+
+    <string name="ej_comba">Comba</string>
+    <string name="desc_comba">Salta a la comba a ritmo constante.</string>
+
+    <string name="ej_sprints">Sprints en el sitio</string>
+    <string name="desc_sprints">Corre en el sitio a máxima velocidad durante 20 segundos y descansa 10.</string>
+
+    <string name="ej_burpees_flexion">Burpees con flexión</string>
+    <string name="desc_burpees_flexion">Burpee completo añadiendo una flexión en el suelo.</string>
+
+    <string name="ej_escaladores">Escaladores rápidos</string>
+    <string name="desc_escaladores">Mountain climbers al máximo ritmo manteniendo la plancha.</string>
+    <string name="abrir_con">Abrir con</string>
+
+    <string name="gestionar_workouts">Gestionar Workouts</string>
+    <string name="gestionar_ejercicios">Gestionar Ejercicios</string>
+
+    <string name="entrenador">Entrenador</string>
+    <string name="workouts">Workouts</string>
+    <string name="ver_video">Ver vídeo</string>
+
+    <string name="seleccionar_workout">Seleccionar Workout</string>
+    <string name="nombre_workout">Nombre</string>
+    <string name="nivel_workout">Nivel</string>
+    <string name="url_video_opcional">URL del vídeo (opcional)</string>
+    <string name="anadir">Añadir</string>
+    <string name="modificar">Modificar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="limpiar_campos">Limpiar campos</string>
+
+    <!-- Mensajes de RegistroFragment -->
+
+    <string name="reg_permiso_camara">Permiso de cámara denegado</string>
+    <string name="reg_camara">Cámara</string>
+    <string name="reg_galeria">Galería</string>
+    <string name="reg_seleccionar_foto">Seleccionar foto</string>
+    <string name="reg_cancelar">Cancelar</string>
+
+    <string name="reg_foto_no_abierta">No se pudo abrir la foto</string>
+    <string name="reg_error_cargar_foto">Error al cargar la foto</string>
+    <string name="reg_error_guardar_foto">Error al guardar la foto</string>
+
+    <string name="reg_login_minimo">Mínimo 4 caracteres</string>
+    <string name="reg_nombre_obligatorio">Introduce el nombre</string>
+    <string name="reg_apellidos_obligatorios">Introduce los apellidos</string>
+    <string name="reg_email_invalido">Email no válido</string>
+    <string name="reg_password_minimo">Mínimo 8 caracteres</string>
+    <string name="reg_password_no_coincide">Las contraseñas no coinciden</string>
+    <string name="reg_seleccionar_fecha">Selecciona la fecha</string>
+    <string name="reg_fecha_obligatoria">Selecciona la fecha de nacimiento</string>
+    <string name="reg_tipo_obligatorio">Selecciona Cliente o Entrenador</string>
+
+    <string name="reg_usuario_existe">El usuario ya existe</string>
+    <string name="reg_login_existe">Este login ya está registrado</string>
+    <string name="reg_email_existe">Este email ya está registrado</string>
+    <string name="reg_otro_email">Utiliza otro email</string>
+    <string name="reg_registro_correcto">Usuario registrado correctamente</string>
+    <string name="reg_error_usuario">Error al guardar el usuario</string>
+    <string name="nivel_no_disponible">nivel no disponible</string>
+
+    <!-- Gestión de ejercicios-->
+    <string name="gestej_num_ejercicios">Ejercicios: %1$d · en orden de serie</string>
+    <string name="gestej_nuevo">+ Nuevo ejercicio</string>
+    <string name="gestej_editar">Editar</string>
+    <string name="gestej_borrar">Borrar</string>
+    <string name="gestej_tipo_tiempo">%1$s · %2$d min</string>
+    <string name="gestej_titulo_form">Ejercicio</string>
+    <string name="gestej_titulo_nuevo">Nuevo ejercicio</string>
+    <string name="gestej_titulo_editar">Editar ejercicio</string>
+    <string name="gestej_workout_de">Workout: %1$s</string>
+    <string name="gestej_label_nombre">Nombre *</string>
+    <string name="gestej_label_tipo">Tipo *</string>
+    <string name="gestej_label_tiempo">Tiempo (min) *</string>
+    <string name="gestej_label_orden">Orden en la serie *</string>
+    <string name="gestej_obligatorio">* Campo obligatorio</string>
+    <string name="gestej_guardar">Guardar</string>
+
+    <!-- Gestionar Workouts: mensajes y dialogo -->
+    <string name="gestwo_error_campos">Introduce un nombre y un nivel válido</string>
+    <string name="gestwo_anadido">Workout añadido</string>
+    <string name="gestwo_selecciona">Selecciona un Workout</string>
+    <string name="gestwo_modificado">Workout modificado</string>
+    <string name="gestwo_borrar_titulo">Eliminar Workout</string>
+    <string name="gestwo_eliminado">Workout eliminado</string>
+
+    <!-- Control de errores de ROOM (try/catch) -->
+    <string name="error_bd">Error al acceder a la base de datos</string>
+    <string name="ejercicio_detalles_error_cargar">No se ha podido cargar el ejercicio</string>
+
+</resources>

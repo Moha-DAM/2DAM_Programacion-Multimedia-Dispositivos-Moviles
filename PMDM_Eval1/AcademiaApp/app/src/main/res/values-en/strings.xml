@@ -1,0 +1,40 @@
+<resources>
+    <!-- Textos en INGLÉS: mismas claves (name) que values/strings.xml -->
+    <string name="app_name">AcademiaApp</string>
+    <string name="desc_logo">Academy logo</string>
+    <string name="desc_video">Watch the course video</string>
+
+    <!-- Login -->
+    <string name="hint_login">Login</string>
+    <string name="hint_pass">Password</string>
+    <string name="recordarme">Remember me</string>
+    <string name="entrar">Sign in</string>
+    <string name="error_campos_vacios">Enter your login and password</string>
+    <string name="error_login">Wrong login or password</string>
+    <string name="error_bd">Database access error</string>
+
+    <!-- Header -->
+    <string name="cabecera_alumno">%1$s · Level %2$d</string>
+
+    <!-- Courses -->
+    <string name="titulo_cursos">Courses</string>
+    <string name="filtrar_categoria">Category:</string>
+    <string name="todas">All</string>
+    <string name="sin_cursos">There are no courses</string>
+    <string name="info_curso">%1$s · Level %2$d</string>
+    <string name="progreso_curso">%1$d %% completed</string>
+    <string name="curso_completado">Completed</string>
+    <string name="abrir_video_con">Open the video with…</string>
+    <string name="salir">Log out</string>
+
+    <!-- Lessons -->
+    <string name="titulo_lecciones">Lessons: %1$s</string>
+    <string name="instrucciones_lecciones">Tap a lesson to mark or unmark it</string>
+    <string name="sin_lecciones">This course has no lessons</string>
+    <string name="titulo_leccion">%1$d. %2$s</string>
+    <string name="duracion_leccion">%1$d min</string>
+    <string name="leccion_completada">Completed</string>
+    <string name="leccion_pendiente">Pending</string>
+    <string name="error_curso">Course not found</string>
+    <string name="volver">Back</string>
+</resources>
