@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo de la App (UD2.2: imagen vectorial, se ve bien en cualquier resolución).
+     Círculo azul con una estrella blanca. CAMBIAR en cada proyecto si el enunciado da un logo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="#FF1565C0"
+        android:pathData="M2,12a10,10 0,1 1,20 0a10,10 0,1 1,-20 0z" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,6.4 L13.53,10.5 L17.9,10.68 L14.47,13.4 L15.64,17.62 L12,15.2 L8.36,17.62 L9.53,13.4 L6.1,10.68 L10.47,10.5 Z" />
+</vector>

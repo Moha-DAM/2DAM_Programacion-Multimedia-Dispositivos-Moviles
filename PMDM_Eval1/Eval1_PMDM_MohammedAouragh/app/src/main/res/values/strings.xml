@@ -1,0 +1,80 @@
+<resources>
+    <!-- Textos en CASTELLANO (idioma por defecto). Ningún texto visible se escribe a mano (UD2.3) -->
+    <string name="app_name">Mi  ocios</string>
+    <string name="eslogan">Mi  ocios Favoritos</string>
+    <string name="desc_logo">Logo de la App</string>
+    <string name="desc_foto">Foto del elemento</string>
+
+    <!-- Login -->
+    <string name="hint_login">Usuario</string>
+    <string name="hint_pass">Contraseña</string>
+    <string name="recordarme">Recordarme</string>
+    <string name="entrar">Entrar</string>
+    <string name="error_campos_vacios">Escribe el usuario y la contraseña</string>
+    <string name="error_login">Usuario o contraseña incorrectos</string>
+
+    <!-- Lista -->
+    <string name="titulo_lista">Elementos</string>
+    <!-- %1$s = nombre del usuario que ha entrado -->
+    <string name="hola_usuario">Hola, %1$s</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="filtrar_categoria">Categoría:</string>
+    <string name="todas">Todas</string>
+    <string name="ayuda_lista">Pulsa un elemento para editarlo o eliminarlo</string>
+    <string name="sin_elementos">No hay elementos</string>
+    <string name="anadir">Añadir</string>
+    <string name="volver">Volver</string>
+    <!-- %1$s = categoría (texto), %2$d = nivel (número) -->
+    <string name="datos_elemento">%1$s · Nivel: %2$d</string>
+    <string name="completado">Completado</string>
+    <string name="sin_cambios">Sin cambios</string>
+
+    <!-- Ficha -->
+    <string name="titulo_nuevo">Nuevo elemento</string>
+    <string name="titulo_editar">Editar elemento</string>
+    <string name="hacer_foto">Hacer foto</string>
+    <string name="hint_nombre">Nombre *</string>
+    <string name="hint_categoria">Categoría *</string>
+    <string name="hint_nivel">Nivel (número) *</string>
+    <string name="hint_telefono">Teléfono (opcional)</string>
+    <string name="hint_email">Email (opcional)</string>
+    <string name="hint_url">Enlace web o de YouTube (opcional)</string>
+    <string name="guardar">Guardar</string>
+    <string name="llamar">Llamar</string>
+    <string name="enviar_email">Enviar email</string>
+    <string name="abrir_enlace">Abrir enlace</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!-- Mensajes -->
+    <string name="error_campos">Rellena el nombre y la categoría</string>
+    <string name="error_nombre_longitud">El nombre debe tener entre 2 y 30 letras</string>
+    <string name="error_nivel">El nivel debe ser un número mayor que 0</string>
+    <string name="error_telefono">El teléfono debe tener 9 cifras</string>
+    <string name="error_email">El email no es válido</string>
+    <string name="error_bd">Error al acceder a la base de datos</string>
+    <string name="error_elemento">No se ha encontrado el elemento</string>
+    <!-- %1$s = nombre del elemento. La Ficha envía este texto a la lista con setResult -->
+    <string name="elemento_guardado">Elemento guardado: %1$s</string>
+    <string name="elemento_eliminado">Elemento eliminado: %1$s</string>
+    <!-- %1$s = nombre del elemento (asunto del email) -->
+    <string name="asunto_email">Sobre %1$s</string>
+    <string name="error_enviar_email">No hay ninguna App de correo</string>
+    <string name="eliminar_titulo">Eliminar elemento</string>
+    <string name="eliminar_mensaje">¿Está seguro de que desea borrar?</string>
+    <string name="si">Sí</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="permiso_denegado">Sin permiso de cámara no se puede hacer la foto</string>
+    <string name="error_camara">No se ha podido abrir la cámara</string>
+    <string name="error_foto">No se ha recibido la foto</string>
+    <string name="error_llamar">No hay ninguna App para llamar</string>
+    <string name="error_enlace">No hay ninguna App para abrir el enlace</string>
+
+    <!-- Ajustes -->
+    <string name="titulo_ajustes">Ajustes</string>
+    <string name="tema">Tema</string>
+    <string name="claro">Claro</string>
+    <string name="oscuro">Oscuro</string>
+    <string name="idioma">Idioma</string>
+    <string name="castellano">Castellano</string>
+    <string name="ingles">Inglés</string>
+</resources>
