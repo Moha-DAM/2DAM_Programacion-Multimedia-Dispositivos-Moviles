@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AJUSTE Ej. 9 (UD2.2): layout para pantallas "-large" (tablets pequeñas, unas 7 pulgadas).
+     Android lo elige solo según el tamaño de la pantalla: no hay que tocar el código.
+     Tiene los MISMOS ids que layout/activity_main.xml, así MainActivity no cambia.
+     Diferencia con el del móvil: texto, botón y foto más grandes, uno debajo de otro -->
+<!-- layout_margin y no padding: MainActivity le pone a "main" el padding de las barras del sistema -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="32dp"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/txtPulsa"
+        android:textSize="28sp" />
+
+    <ImageButton
+        android:id="@+id/imageButton"
+        android:layout_width="220dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="32dp"
+        app:srcCompat="@drawable/icontel" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="300dp"
+        android:layout_height="260dp"
+        android:layout_marginTop="32dp"
+        app:srcCompat="@drawable/foto_profil_med" />
+
+</LinearLayout>

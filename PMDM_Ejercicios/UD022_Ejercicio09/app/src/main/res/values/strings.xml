@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">UD02-1_Ejercicio06</string>
+
+    <string name="txtPulsa">Pulsa para llamar a MOHAMMED</string>
+    <string name="txtLlamando">Llamando a MOHAMMED</string>
+    <string name="txtFinLlamada">Llamada terminada</string>
+
+
+
+</resources>

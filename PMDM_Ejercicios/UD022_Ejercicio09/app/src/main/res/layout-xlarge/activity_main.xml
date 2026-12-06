@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AJUSTE Ej. 9 (UD2.2): layout para pantallas "-xlarge" (tablets grandes, unas 10 pulgadas).
+     Android lo elige solo según el tamaño de la pantalla: no hay que tocar el código.
+     Tiene los MISMOS ids que layout/activity_main.xml, así MainActivity no cambia.
+     Diferencia: texto aún más grande, y el botón y la foto uno al lado del otro (hay sitio a lo ancho) -->
+<!-- layout_margin y no padding: MainActivity le pone a "main" el padding de las barras del sistema -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="32dp"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/txtPulsa"
+        android:textSize="36sp" />
+
+    <!-- Fila horizontal: el botón a la izquierda y la foto a la derecha -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/imageButton"
+            android:layout_width="240dp"
+            android:layout_height="200dp"
+            app:srcCompat="@drawable/icontel" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="360dp"
+            android:layout_height="320dp"
+            android:layout_marginStart="40dp"
+            app:srcCompat="@drawable/foto_profil_med" />
+    </LinearLayout>
+
+</LinearLayout>
