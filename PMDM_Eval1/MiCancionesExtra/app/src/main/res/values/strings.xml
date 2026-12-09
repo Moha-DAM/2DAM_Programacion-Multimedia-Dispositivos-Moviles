@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">MiCancionesExtra</string>
+    <string name="txt_titulo">Canciones Favoritas</string>
+
+    <!-- Login -->
+    <string name="hint_login">Usuario</string>
+    <string name="hint_pass">Contraseña</string>
+    <string name="btn_entrar">Entrar</string>
+    <string name="btn_registrarse">Registrarse</string>
+    <string name="btn_volver">Volver</string>
+    <string name="error_login">Usuario o contraseña incorrectos</string>
+    <string name="recordarme">Recordarme</string> <!-- EXTRA -->
+
+    <!-- Registro -->
+    <string name="titulo_registro">Registro</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="btn_foto">Hacer foto</string>
+    <string name="desc_foto">Foto del usuario</string>
+    <string name="error_registro">Escribe nombre, usuario y contraseña</string>
+    <string name="usuario_registrado">Usuario registrado</string>
+
+    <!-- Lista. %1$s = nombre del usuario -->
+    <string name="hola_usuario">Hola, %1$s</string>
+
+    <!-- Campos -->
+    <string name="hint_titulo">Título</string>
+    <string name="hint_autor">Autor</string>
+    <string name="hint_url">URL (https://…)</string>
+
+    <!-- Botones -->
+    <string name="btn_anadir">Añadir</string>
+    <string name="btn_modificar">Modificar</string>
+    <string name="btn_borrar">Borrar</string>
+    <string name="btn_editar">Editar</string> <!-- EXTRA -->
+
+    <!-- EXTRA: pantalla Editar -->
+    <string name="titulo_editar">Editar canción</string>
+
+    <!-- Mensajes -->
+    <string name="error_campos">Escribe título, autor y URL</string>
+    <string name="cancion_anadida">Canción añadida</string>
+    <string name="cancion_modificada">Canción modificada</string>
+    <string name="cancion_borrada">Canción borrada</string>
+
+    <!-- Diálogo de borrar -->
+    <string name="borrar_titulo">Borrar</string>
+    <string name="borrar_mensaje">¿Está seguro de que desea borrar?</string>
+    <string name="si">Sí</string>
+    <string name="cancelar">Cancelar</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">CamaraFoto</string>
+
+    <string name="txt_titulo">Cámara de fotos</string>
+    <string name="btn_foto">Hacer foto</string>
+    <string name="desc_foto">Foto hecha con la cámara</string>
+
+    <!-- Mensajes -->
+    <string name="sin_camara">Este dispositivo no tiene cámara</string>
+    <string name="foto_cancelada">No se ha hecho ninguna foto</string>
+</resources>

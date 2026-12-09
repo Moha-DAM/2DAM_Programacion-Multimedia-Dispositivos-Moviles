@@ -1,0 +1,60 @@
+<resources>
+    <!-- Textos en CASTELLANO (idioma por defecto). Ningún texto visible se escribe a mano (UD2.3) -->
+    <string name="app_name">Mi  ocios</string>
+    <string name="eslogan">Mi  ocios Favoritos</string>
+    <string name="desc_logo">Logo de la App</string>
+    <string name="desc_foto">Foto del elemento</string>
+
+    <!-- Login -->
+    <string name="hint_login">Usuario</string>
+    <string name="hint_pass">Contraseña</string>
+    <string name="recordarme">Recordarme</string>
+    <string name="entrar">Entrar</string>
+    <string name="error_login">Usuario o contraseña incorrectos</string>
+
+    <!-- Lista -->
+    <string name="titulo_lista">Elementos</string>
+    <!-- %1$s = nombre del usuario que ha entrado -->
+    <string name="hola_usuario">Hola, %1$s</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="filtrar_categoria">Categoría:</string>
+    <string name="todas">Todas</string>
+    <string name="ayuda_lista">Pulsa un elemento para editarlo o eliminarlo</string>
+    <string name="sin_elementos">No hay elementos</string>
+    <string name="anadir">Añadir</string>
+    <string name="volver">Volver</string>
+    <!-- %1$s = categoría (texto), %2$d = nivel (número) -->
+    <string name="datos_elemento">%1$s · Nivel: %2$d</string>
+    <string name="completado">Completado</string>
+
+    <!-- Ficha -->
+    <string name="titulo_nuevo">Nuevo elemento</string>
+    <string name="titulo_editar">Editar elemento</string>
+    <string name="hacer_foto">Hacer foto</string>
+    <string name="hint_nombre">Nombre *</string>
+    <string name="hint_categoria">Categoría *</string>
+    <string name="hint_nivel">Nivel (número) *</string>
+    <string name="hint_url">Enlace https://… *</string>
+    <string name="guardar">Guardar</string>
+    <string name="abrir_enlace">Abrir enlace</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!-- Mensajes -->
+    <string name="error_campos">Rellena todos los campos</string>
+    <!-- %1$s = nombre del elemento. La Ficha envía este texto a la lista con setResult -->
+    <string name="elemento_guardado">Elemento guardado: %1$s</string>
+    <string name="elemento_eliminado">Elemento eliminado: %1$s</string>
+    <string name="eliminar_titulo">Eliminar elemento</string>
+    <string name="eliminar_mensaje">¿Está seguro de que desea borrar?</string>
+    <string name="si">Sí</string>
+    <string name="cancelar">Cancelar</string>
+
+    <!-- Ajustes -->
+    <string name="titulo_ajustes">Ajustes</string>
+    <string name="tema">Tema</string>
+    <string name="claro">Claro</string>
+    <string name="oscuro">Oscuro</string>
+    <string name="idioma">Idioma</string>
+    <string name="castellano">Castellano</string>
+    <string name="ingles">Inglés</string>
+</resources>

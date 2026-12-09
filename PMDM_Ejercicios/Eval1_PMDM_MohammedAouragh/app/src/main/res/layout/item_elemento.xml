@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Molde de UNA fila del RecyclerView (UD2.4).
+     OJO: layout_height = wrap_content (si no, cada fila ocupa toda la pantalla) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="10dp">
+
+    <ImageView
+        android:id="@+id/imgFotoElemento"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:contentDescription="@string/desc_foto"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtNombreElemento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDatosElemento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- Completado: cada usuario marca o desmarca los suyos (tabla t_completados) -->
+    <CheckBox
+        android:id="@+id/cbCompletado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/completado" />
+
+</LinearLayout>

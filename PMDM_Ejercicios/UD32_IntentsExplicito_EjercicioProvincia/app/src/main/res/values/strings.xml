@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">UD32_IntentsExplicito_EjercicioProvincia</string>
+
+    <string name="txt_elige">Has seleccionado: %1$s</string>
+    <string name="txt_rsultado">Aquí saldrá tu elección</string>
+    <string name="btn_aceptar">Aceptar</string>
+    <string name="btn_select">Selecciona una Provincia</string>
+    <string name="vizcaya">Vizcaya</string>
+    <string name="guipuzcoa">Guipúzcoa</string>
+    <string name="alaba">Álava</string>
+    <string name="navarra">Navarra</string>
+    <string name="sin_seleccion">Marca una provincia antes de aceptar</string>
+
+</resources>

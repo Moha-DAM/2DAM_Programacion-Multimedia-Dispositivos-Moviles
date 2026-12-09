@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fila de una empresa: id, nombre y localización en columnas (weight 1-2-2).
+     Sin textColor fijo: así se ve también con el tema oscuro -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/TextViewId"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="4dp"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/TextViewName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:padding="4dp"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/TextViewLocalization"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:padding="4dp"
+        android:textSize="16sp" />
+</LinearLayout>

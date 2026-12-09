@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">UD42_ROOM_CancionesFavoritas</string>
+    <string name="txt_titulo">Canciones Favoritas</string>
+
+    <!-- Ayuda en pantalla. \n = salto de línea. El salto del XML cuenta como un espacio -->
+    <string name="ayuda_pulsar">Pulsa una canción: se abre en YouTube.\nMantén pulsada
+        una canción: la eliges para Modificar o Borrar.</string>
+
+    <!-- Campos -->
+    <string name="hint_titulo">Título</string>
+    <string name="hint_autor">Autor</string>
+    <string name="hint_url">URL (https://…)</string>
+
+    <!-- Botones -->
+    <string name="btn_anadir">Añadir</string>
+    <string name="btn_modificar">Modificar</string>
+    <string name="btn_borrar">Borrar</string>
+
+    <!-- Mensajes -->
+    <string name="error_campos">Escribe título, autor y URL</string>
+    <string name="elige_cancion">Primero mantén pulsada una canción de la lista</string>
+    <string name="cancion_anadida">Canción añadida</string>
+    <string name="cancion_modificada">Canción modificada</string>
+    <string name="cancion_borrada">Canción borrada</string>
+
+    <!-- Diálogo de borrar -->
+    <string name="borrar_titulo">Borrar</string>
+    <string name="borrar_mensaje">¿Está seguro de que desea borrar?</string>
+    <string name="si">Sí</string>
+    <string name="cancelar">Cancelar</string>
+</resources>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EXTRA: molde de cada fila: textos a la izquierda, botones editar y borrar a la derecha.
+height wrap_content: con match_parent cada fila ocuparía toda la pantalla -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <LinearLayout
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+
+        <TextView
+            android:id="@+id/tvAutor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+
+            />
+
+        <TextView
+            android:id="@+id/tvUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+
+            />
+    </LinearLayout>
+
+    <!-- Iconos del sistema (@android:drawable): no hace falta crearlos -->
+    <ImageButton
+        android:id="@+id/btnEditar"
+        android:layout_width="48dp"
+        android:layout_height="60dp"
+        android:background="@null"
+        android:contentDescription="@string/btn_editar"
+        android:src="@android:drawable/ic_menu_edit" />
+
+    <ImageButton
+        android:id="@+id/btnBorrar"
+        android:layout_width="48dp"
+        android:layout_height="60dp"
+        android:background="@null"
+        android:contentDescription="@string/btn_borrar"
+        android:src="@android:drawable/ic_menu_delete" />
+
+
+</LinearLayout>

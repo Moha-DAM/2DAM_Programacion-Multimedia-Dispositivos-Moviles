@@ -1,0 +1,23 @@
+package es.elorrieta.eval1_pmdm_mohammedaouragh.bd.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.Query
+import es.elorrieta.eval1_pmdm_mohammedaouragh.bd.entidades.Completado
+
+// @Dao (UD4.2): marcar y desmarcar los elementos completados de cada usuario
+@Dao
+interface CompletadoDao {
+
+    // Marcar: añade la fila "el usuario X ha completado el elemento Y"
+    @Insert
+    fun insert(completado: Completado)
+
+    // Desmarcar: borra esa fila (con SQL propia: no hace falta tener el objeto)
+    @Query("DELETE FROM t_completados WHERE usuarioId = :usuarioId AND elementoId = :elementoId")
+    fun desmarcar(usuarioId: Long, elementoId: Long)
+
+    // Los ids de los elementos que ha completado el usuario (para marcar los CheckBox de la lista)
+    @Query("SELECT elementoId FROM t_completados WHERE usuarioId = :usuarioId")
+    fun getIdsCompletados(usuarioId: Long): List<Long>
+}

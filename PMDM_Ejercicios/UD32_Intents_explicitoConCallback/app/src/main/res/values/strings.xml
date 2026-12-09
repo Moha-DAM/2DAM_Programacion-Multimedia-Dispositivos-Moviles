@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Intent_callback</string>
+    <string name="txt_Activity1">Activity 1</string>
+    <string name="txt_Activity2">Activity 2</string>
+    <string name="rb_contable">Contable</string>
+    <string name="rb_comercial">Comercial</string>
+    <string name="btn_ir">IR</string>
+    <string name="btn_volver">Volver</string>
+
+    <!-- Textos de Activity2. %1$s = hueco para un texto, %1$d = hueco para un número -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_edad">Edad</string>
+    <string name="txt_nombre">Nombre: %1$s</string>
+    <string name="txt_edad">Edad: %1$d años</string>
+
+    <!-- CALLBACK: botón Aceptar, mensajes y resultado en MainActivity -->
+    <string name="btn_aceptar">Aceptar</string>
+    <string name="msg_elige">Elige un puesto</string>
+    <string name="msg_cancelado">Operación cancelada</string>
+    <string name="hint_resultado">Aquí saldrá el puesto elegido</string>
+    <string name="txt_resultado">Puesto elegido: %1$s</string>
+
+
+</resources>

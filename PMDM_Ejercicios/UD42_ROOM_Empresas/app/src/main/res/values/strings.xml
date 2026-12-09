@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Empresas ROOM</string>
+
+    <!-- Botones -->
+    <string name="find_all_enterprises">Ver todas</string>
+    <string name="add_new_enterprise">Añadir 2</string>
+    <string name="delete_enterprise">Borrar Bilbaotech</string>
+    <string name="delete_by_name">Borrar New Horizon</string>
+
+    <!-- Cabecera de la lista -->
+    <string name="ID">ID</string>
+    <string name="Name">Nombre</string>
+    <string name="Localization">Localización</string>
+</resources>

@@ -1,0 +1,57 @@
+<resources>
+    <!-- Textos en INGLÉS (UD2.3): carpeta values-en (el tema ponía values-eng) y mismas claves (name) -->
+    <string name="app_name">Eval1_PMDM_MohammedAouragh</string>
+    <string name="eslogan">PMDM project template</string>
+    <string name="desc_logo">App logo</string>
+    <string name="desc_foto">Item photo</string>
+
+    <!-- Login -->
+    <string name="hint_login">User</string>
+    <string name="hint_pass">Password</string>
+    <string name="recordarme">Remember me</string>
+    <string name="entrar">Sign in</string>
+    <string name="error_login">Wrong user or password</string>
+
+    <!-- List -->
+    <string name="titulo_lista">Items</string>
+    <string name="hola_usuario">Hello, %1$s</string>
+    <string name="ajustes">Settings</string>
+    <string name="filtrar_categoria">Category:</string>
+    <string name="todas">All</string>
+    <string name="ayuda_lista">Tap an item to edit or delete it</string>
+    <string name="sin_elementos">There are no items</string>
+    <string name="anadir">Add</string>
+    <string name="volver">Back</string>
+    <string name="datos_elemento">%1$s · Level: %2$d</string>
+    <string name="completado">Completed</string>
+
+    <!-- Item card -->
+    <string name="titulo_nuevo">New item</string>
+    <string name="titulo_editar">Edit item</string>
+    <string name="hacer_foto">Take photo</string>
+    <string name="hint_nombre">Name *</string>
+    <string name="hint_categoria">Category *</string>
+    <string name="hint_nivel">Level (number) *</string>
+    <string name="hint_url">Link https://… *</string>
+    <string name="guardar">Save</string>
+    <string name="abrir_enlace">Open link</string>
+    <string name="eliminar">Delete</string>
+
+    <!-- Messages -->
+    <string name="error_campos">Fill in all the fields</string>
+    <string name="elemento_guardado">Item saved: %1$s</string>
+    <string name="elemento_eliminado">Item deleted: %1$s</string>
+    <string name="eliminar_titulo">Delete item</string>
+    <string name="eliminar_mensaje">Are you sure you want to delete?</string>
+    <string name="si">Yes</string>
+    <string name="cancelar">Cancel</string>
+
+    <!-- Settings -->
+    <string name="titulo_ajustes">Settings</string>
+    <string name="tema">Theme</string>
+    <string name="claro">Light</string>
+    <string name="oscuro">Dark</string>
+    <string name="idioma">Language</string>
+    <string name="castellano">Spanish</string>
+    <string name="ingles">English</string>
+</resources>

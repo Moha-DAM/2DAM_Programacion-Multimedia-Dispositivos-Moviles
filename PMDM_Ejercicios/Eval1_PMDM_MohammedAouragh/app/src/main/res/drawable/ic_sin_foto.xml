@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Imagen para los elementos sin foto: círculo gris con un paisaje blanco (montañas y sol) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="#FFBDBDBD"
+        android:pathData="M2,12a10,10 0,1 1,20 0a10,10 0,1 1,-20 0z" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5.5,16.5 L9.5,11.5 L12.5,15 L15.5,11 L19.5,16.5 Z M8,8.5a1.6,1.6 0,1 1,3.2 0a1.6,1.6 0,1 1,-3.2 0z" />
+</vector>

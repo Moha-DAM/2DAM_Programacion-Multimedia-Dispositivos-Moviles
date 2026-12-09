@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AgendaTel</string>
+
+    <string name="txt_titulo">Mis contactos</string>
+    <string name="txt_ayuda">Pulsa un contacto para marcar su número</string>
+
+    <!-- Mensajes -->
+    <string name="sin_permiso">Sin permiso no se puede leer la agenda</string>
+    <string name="agenda_vacia">La agenda está vacía</string>
+</resources>

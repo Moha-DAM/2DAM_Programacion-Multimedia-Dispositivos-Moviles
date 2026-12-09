@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">UD2.4_Ejercicio_AdapterList_Extra</string>
+    <string name="txt_User">USUARIOS</string>
+
+    <string name="edad">%1$d años</string>
+
+    <!-- Ej. 12: campos, botones y mensajes -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="hint_edad">Edad</string>
+    <string name="btn_nuevo">Nuevo</string>
+    <string name="btn_borrar">Borrar</string>
+    <string name="btn_modificar">Modificar</string>
+    <string name="error_nuevo">Escribe nombre, apellido y edad</string>
+    <!-- AJUSTE: ya no se busca por nombre: se elige el usuario pulsándolo en la lista -->
+    <string name="error_modificar">Rellena nombre, apellido y edad</string>
+    <string name="seleccionar_primero">Pulsa primero un usuario de la lista</string>
+    <string name="usuario_anadido">Usuario añadido</string>
+    <string name="usuario_borrado">Usuario borrado</string>
+    <string name="usuario_modificado">Usuario modificado</string>
+
+
+</resources>

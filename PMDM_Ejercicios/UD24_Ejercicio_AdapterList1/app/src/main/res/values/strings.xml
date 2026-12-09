@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">UD2.4_Ejercicio_AdapterList1</string>
+    <string name="txt_User">USUARIOS</string>
+
+    <string name="edad">%1$d años</string>
+
+    <!-- Ej. 12: campos, botones y mensajes -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="hint_edad">Edad</string>
+    <string name="btn_nuevo">Nuevo</string>
+    <string name="btn_borrar">Borrar</string>
+    <string name="btn_modificar">Modificar</string>
+    <string name="error_nuevo">Escribe nombre, apellido y edad</string>
+    <string name="error_borrar">Escribe el nombre del usuario que quieres borrar</string>
+    <string name="error_modificar">Escribe el nombre y la edad nueva</string>
+    <string name="no_encontrado">No hay ningún usuario con ese nombre</string>
+    <string name="usuario_anadido">Usuario añadido</string>
+    <string name="usuario_borrado">Usuario borrado</string>
+    <string name="usuario_modificado">Edad modificada</string>
+
+
+</resources>

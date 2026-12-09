@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">UD32_IntentsExplicito_MinijuegoFriki</string>
+
+    <!-- Portada -->
+    <string name="txt_titulo">Minijuego friki</string>
+    <string name="txt_descripcion">10 preguntas de películas y videojuegos. ¿Cuántas aciertas?</string>
+    <string name="btn_empezar">Empezar</string>
+
+    <!-- Preguntas -->
+    <string name="txt_numero">Pregunta %1$d de 10</string>
+    <string name="txt_aciertos">Aciertos: %1$d</string>
+    <string name="btn_siguiente">Siguiente</string>
+    <string name="btn_ver_resultado">Ver resultado</string>
+    <string name="msg_elige">Elige una respuesta</string>
+    <string name="msg_correcto">¡Correcto!</string>
+    <string name="msg_fallo">Fallo</string>
+
+    <!-- Resultado -->
+    <string name="txt_resultado">Has acertado %1$d de 10</string>
+    <string name="btn_reiniciar">Reiniciar</string>
+
+    <!-- Pregunta 1 -->
+    <string name="p1_pregunta">¿Cómo se llama el padre de Luke Skywalker?</string>
+    <string name="p1_r1">Obi-Wan Kenobi</string>
+    <string name="p1_r2">Darth Vader</string>
+    <string name="p1_r3">Yoda</string>
+
+    <!-- Pregunta 2 -->
+    <string name="p2_pregunta">¿De qué color es el sable láser de Mace Windu?</string>
+    <string name="p2_r1">Morado</string>
+    <string name="p2_r2">Azul</string>
+    <string name="p2_r3">Verde</string>
+
+    <!-- Pregunta 3 -->
+    <string name="p3_pregunta">¿Cuál es la profesión de Mario?</string>
+    <string name="p3_r1">Carpintero</string>
+    <string name="p3_r2">Cocinero</string>
+    <string name="p3_r3">Fontanero</string>
+
+    <!-- Pregunta 4 -->
+    <string name="p4_pregunta">¿Qué Pokémon es el número 25 de la Pokédex?</string>
+    <string name="p4_r1">Charmander</string>
+    <string name="p4_r2">Pikachu</string>
+    <string name="p4_r3">Eevee</string>
+
+    <!-- Pregunta 5 -->
+    <string name="p5_pregunta">¿A qué casa de Hogwarts pertenece Harry Potter?</string>
+    <string name="p5_r1">Gryffindor</string>
+    <string name="p5_r2">Slytherin</string>
+    <string name="p5_r3">Ravenclaw</string>
+
+    <!-- Pregunta 6 -->
+    <string name="p6_pregunta">¿Cómo se llama el protagonista de The Legend of Zelda?</string>
+    <string name="p6_r1">Zelda</string>
+    <string name="p6_r2">Ganon</string>
+    <string name="p6_r3">Link</string>
+
+    <!-- Pregunta 7 -->
+    <string name="p7_pregunta">¿Qué pastilla elige Neo en Matrix?</string>
+    <string name="p7_r1">La azul</string>
+    <string name="p7_r2">La roja</string>
+    <string name="p7_r3">La verde</string>
+
+    <!-- Pregunta 8 -->
+    <string name="p8_pregunta">¿Cuántos anillos de poder se forjaron en El Señor de los Anillos?</string>
+    <string name="p8_r1">20</string>
+    <string name="p8_r2">9</string>
+    <string name="p8_r3">1</string>
+
+    <!-- Pregunta 9 -->
+    <string name="p9_pregunta">¿Cuál es el nombre real de Iron Man?</string>
+    <string name="p9_r1">Bruce Wayne</string>
+    <string name="p9_r2">Peter Parker</string>
+    <string name="p9_r3">Tony Stark</string>
+
+    <!-- Pregunta 10 -->
+    <string name="p10_pregunta">¿Qué bloque hace falta para el portal al Nether en Minecraft?</string>
+    <string name="p10_r1">Diamante</string>
+    <string name="p10_r2">Obsidiana</string>
+    <string name="p10_r3">Piedra</string>
+
+</resources>
