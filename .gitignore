@@ -1,0 +1,22 @@
+# Gradle y compilación
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Configuración local de Android Studio
+local.properties
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credenciales
+.env
+google-services.json
